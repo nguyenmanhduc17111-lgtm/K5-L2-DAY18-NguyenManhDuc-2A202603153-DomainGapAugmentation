@@ -1,0 +1,85 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Đổi màu ảnh synthetic theo ảnh train thật bằng FDA để thu hẹp domain gap về màu sắc.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 60,
+  "labels": "9b83af27bb43",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 5,
+        "fp": 8,
+        "ap50": 31.6,
+        "recall": 20.0,
+        "precision": 38.5
+      },
+      "car": {
+        "support": 97,
+        "tp": 65,
+        "fp": 16,
+        "ap50": 70.0,
+        "recall": 67.0,
+        "precision": 80.2
+      },
+      "all": {
+        "support": 122,
+        "tp": 70,
+        "fp": 24,
+        "ap50": 50.8,
+        "recall": 57.4,
+        "precision": 74.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

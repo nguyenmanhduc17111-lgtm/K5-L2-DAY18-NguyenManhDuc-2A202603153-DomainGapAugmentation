@@ -1,0 +1,18 @@
+{
+  "note": "Kết hợp các thay đổi có ích: 200 synthetic như thu1, thêm lật ngang và FDA cho ảnh synth.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

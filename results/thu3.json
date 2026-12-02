@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm lật ngang vào thu2 vì cảnh đường phố đối xứng trái phải, kỳ vọng tăng AP50 thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 62,
+  "labels": "9b83af27bb43",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 7,
+        "fp": 9,
+        "ap50": 30.7,
+        "recall": 28.0,
+        "precision": 43.8
+      },
+      "car": {
+        "support": 97,
+        "tp": 63,
+        "fp": 15,
+        "ap50": 69.7,
+        "recall": 64.9,
+        "precision": 80.8
+      },
+      "all": {
+        "support": 122,
+        "tp": 70,
+        "fp": 24,
+        "ap50": 50.2,
+        "recall": 57.4,
+        "precision": 74.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.3,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 93.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
